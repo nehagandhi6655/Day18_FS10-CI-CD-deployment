@@ -30,7 +30,7 @@ ENV PATH="/app/.venv/bin:$PATH"
 
 # Copy FastAPI application
 COPY app/ ./app/
-
+COPY observability/ ./observability/
 # Application port
 EXPOSE 8000
 
