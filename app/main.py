@@ -1,4 +1,3 @@
-
 from fastapi import FastAPI
 
 app = FastAPI(
@@ -7,14 +6,12 @@ app = FastAPI(
     version="1.0.0",
 )
 
-
 @app.get("/")
 def home():
     return {
         "message": "Welcome to Day 18 FS10",
         "status": "success",
     }
-
 
 @app.get("/health")
 def health_check():
