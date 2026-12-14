@@ -30,3 +30,12 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 88
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*", "observability*"]
+exclude = ["tests*"]

@@ -225,7 +225,7 @@ wheels = [
 [[package]]
 name = "day18-fs10"
 version = "1.0.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "fastapi" },
     { name = "greenlet" },
